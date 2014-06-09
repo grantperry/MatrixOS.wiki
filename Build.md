@@ -1,5 +1,4 @@
 # Build
-***
 ## Cross Compiler
 MatrixOS is build using a [GCC Cross Compiler](http://wiki.osdev.org/GCC_Cross-Compiler)
 ### GCC and Binutils
