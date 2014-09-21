@@ -6,7 +6,7 @@ MatrixOS can be built with:
 
 | Binutils:point_down: GCC :point_right: | 4.8.2 | 4.8.3 | 4.9.0 | 4.9.1 |
 | -------------------------------------: | :---: | :---: | :---: | :---: |
-| 2.24                                   | :+1:  |       | :-1:  | :---: |
+| 2.24                                   | :+1:  |       | :-1:  |       |
 
 [GNU Binutils Download](http://ftp.gnu.org/gnu/binutils/)
 [GNU GCC Download](http://ftp.gnu.org/gnu/gcc/)
