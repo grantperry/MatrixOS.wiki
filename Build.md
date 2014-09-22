@@ -10,3 +10,8 @@ MatrixOS can be built with:
 
 [GNU Binutils Download](http://ftp.gnu.org/gnu/binutils/)
 [GNU GCC Download](http://ftp.gnu.org/gnu/gcc/)
+
+run this command
+`sudo apt-get install libgmp3-dev libmpfr-dev libisl-dev libcloog-isl-dev libmpc-dev`
+
+then follow this tutorial [GCC Cross-Compiler - OSDEV](http://wiki.osdev.org/GCC_Cross-Compiler)
